@@ -1,0 +1,31 @@
+.back{position:fixed;top:14px;left:14px;z-index:50;background:#f6efdd;color:#10183a;border:2px solid #10183a;border-radius:99px;padding:.3rem 1rem;text-decoration:none;font-size:1rem}
+body.mag{background:#10183a}
+.cover{position:relative;margin:0 auto;width:min(100vw,75vh);aspect-ratio:3/4;overflow:hidden;background:url(../images/blossom-sky.webp) 35% center/cover}
+.cover h1{position:absolute;top:1%;left:0;right:0;text-align:center;font-size:min(22vw,17vh);letter-spacing:.05em;color:#f6efdd;z-index:1;text-shadow:0 4px 30px #10183a99}
+.cover .star{position:absolute;bottom:0;left:50%;height:90%;translate:-50% 0;z-index:2;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.cover .line{position:absolute;z-index:3;background:#f6efdd;color:#10183a;padding:.4rem .8rem;border:2px solid #10183a;box-shadow:5px 5px 0 #d9a441;font:italic 700 min(2.2vw,2.6vh)/1.15 "Bodoni Moda",serif}
+.l1{left:4%;top:32%;max-width:34%}.l2{right:4%;bottom:10%;max-width:36%}.l3{left:4%;bottom:6%;font-style:normal;font-size:min(1.5vw,1.8vh)}
+.spread{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;background:#f6efdd;color:#10183a}
+.spread img{width:100%;height:100%;object-fit:cover;display:block;max-height:100vh}
+.copy{padding:10vh 7vw;align-self:center;display:grid;gap:1.2rem}
+.copy h2{font-size:clamp(2.2rem,5vw,4.4rem);margin:0}.copy .eyebrow{color:#8a5a12}
+.copy p.drop::first-letter{float:left;font:700 5.2rem/.8 "Bodoni Moda",serif;color:#b8862e;padding-right:.1em}
+.copy q{font:italic 700 clamp(1.5rem,2.6vw,2.2rem)/1.2 "Bodoni Moda",serif;border-left:5px solid #d9a441;padding-left:1rem;quotes:none}
+.spread.rev img{order:2}
+@media(max-width:760px){.spread{grid-template-columns:1fr}.spread.rev img{order:0}.spread img{height:60vh}.cover .line{font-size:3.2vw}}
+body.art{background:linear-gradient(#2857b8,#f3c98b 85%);height:100vh;overflow:hidden;position:relative}
+.sun{position:fixed;left:50%;top:60%;width:44vmin;height:44vmin;border-radius:50%;translate:-50% -50%;background:radial-gradient(circle at 35% 35%,#fffbea,#f3d58a 60%,#d9a441);box-shadow:0 0 120px #ffe2a0;animation:breathe 8s ease-in-out infinite alternate}
+.cl{position:fixed;width:60vmin;height:42vmin;background:url(../images/cloud1.webp) center/contain no-repeat;animation:drift linear infinite;opacity:.9}
+.cl:nth-of-type(3n+2){background-image:url(../images/cloud2.webp)}.cl:nth-of-type(3n){background-image:url(../images/cloud3.webp)}
+.bb{position:fixed;top:0;width:min(42vw,520px);aspect-ratio:887/1200;background:url(../images/branch-l.webp) center/contain no-repeat;transform-origin:0 0;animation:sway 7s ease-in-out infinite alternate}
+.bb.r{right:0;background-image:url(../images/branch-r.webp);transform-origin:100% 0}.bb.l{left:0}
+.pt{position:fixed;top:-60px;width:34px;height:34px;background:url(../images/blossom.webp) center/contain no-repeat;animation:fall linear infinite,sway2 3s ease-in-out infinite alternate}
+.motto{position:fixed;left:50%;bottom:6vh;translate:-50% 0;width:min(92vw,720px);background:#f6efdd;border:2px solid #10183a;box-shadow:8px 8px 0 #d9a441;padding:1.2rem 1.6rem;text-align:center;z-index:5}
+.motto h1{font-size:clamp(1.5rem,4vw,2.8rem)}.motto h1 span{display:block;opacity:0;animation:in 1.6s ease forwards}.motto h1 span+span{animation-delay:1.8s}
+.motto small{letter-spacing:.2em;text-transform:uppercase;color:#8a5a12}
+@keyframes in{from{opacity:0;translate:0 20px;letter-spacing:.2em}to{opacity:1}}
+@keyframes breathe{to{scale:1.08}}@keyframes drift{from{translate:-70vw 0}to{translate:130vw 0}}
+@keyframes sway{to{rotate:3deg}}@keyframes sway2{to{translate:40px 0}}@keyframes fall{to{transform:translateY(115vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){.sun,.cl,.bb,.pt,.motto h1 span{animation:none;opacity:1}}
+.bb.l{-webkit-mask-image:radial-gradient(ellipse 100% 90% at 0 35%,#000 55%,transparent 98%);mask-image:radial-gradient(ellipse 100% 90% at 0 35%,#000 55%,transparent 98%)}
+.bb.r{-webkit-mask-image:radial-gradient(ellipse 100% 90% at 100% 35%,#000 55%,transparent 98%);mask-image:radial-gradient(ellipse 100% 90% at 100% 35%,#000 55%,transparent 98%)}
